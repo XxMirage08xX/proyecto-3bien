@@ -1,0 +1,307 @@
+[
+    {
+        "id": "abrigo-01",
+        "titulo": "Abrigo 01",
+        "imagen": "./img/abrigos/01.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "abrigo-02",
+        "titulo": "Abrigo 02",
+        "imagen": "./img/abrigos/02.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "abrigo-03",
+        "titulo": "Abrigo 03",
+        "imagen": "./img/abrigos/03.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "abrigo-04",
+        "titulo": "Abrigo 04",
+        "imagen": "./img/abrigos/04.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "abrigo-05",
+        "titulo": "Abrigo 05",
+        "imagen": "./img/abrigos/05.jpg",
+        "categoria": {
+            "nombre": "Abrigos",
+            "id": "abrigos"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-01",
+        "titulo": "Camiseta 01",
+        "imagen": "./img/camisetas/01.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-02",
+        "titulo": "Camiseta 02",
+        "imagen": "./img/camisetas/02.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-03",
+        "titulo": "Camiseta 03",
+        "imagen": "./img/camisetas/03.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-04",
+        "titulo": "Camiseta 04",
+        "imagen": "./img/camisetas/04.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-05",
+        "titulo": "Camiseta 05",
+        "imagen": "./img/camisetas/05.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-06",
+        "titulo": "Camiseta 06",
+        "imagen": "./img/camisetas/06.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-07",
+        "titulo": "Camiseta 07",
+        "imagen": "./img/camisetas/07.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "camiseta-08",
+        "titulo": "Camiseta 08",
+        "imagen": "./img/camisetas/08.jpg",
+        "categoria": {
+            "nombre": "Camisetas",
+            "id": "camisetas"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "pantalon-01",
+        "titulo": "Pantalón 01",
+        "imagen": "./img/pantalones/01.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "pantalon-02",
+        "titulo": "Pantalón 02",
+        "imagen": "./img/pantalones/02.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "pantalon-03",
+        "titulo": "Pantalón 03",
+        "imagen": "./img/pantalones/03.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "pantalon-04",
+        "titulo": "Pantalón 04",
+        "imagen": "./img/pantalones/04.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "pantalon-05",
+        "titulo": "Pantalón 05",
+        "imagen": "./img/pantalones/05.jpg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "perfume_M-01",
+        "titulo": "Kenzo World",
+        "imagen": "./img/perfumes_m/kenzo.webp",
+        "categoria": {
+            "nombre": "Perfumes de mujer",
+            "id": "perfume_m"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "perfume_M-02",
+        "titulo": "Persona 3 Heroine",
+        "imagen": "./img/perfumes_m/persona3_primaniacs_heroine_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de mujer",
+            "id": "perfume_m"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "perfume_M-03",
+        "titulo": "Persona 3 Yukari",
+        "imagen": "./img/perfumes_m/persona3_primaniacs_yukari_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de mujer",
+            "id": "perfume_m"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "perfume_M-04",
+        "titulo": "Persona 3 Mitsuru",
+        "imagen": "./img/perfumes_m/persona3_primaniacs_mitsuru_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de mujer",
+            "id": "perfume_m"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "perfume_M-05",
+        "titulo": "Persona 3 Fukka",
+        "imagen": "./img/perfumes_m/persona3_primaniacs_fukka_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de mujer",
+            "id": "perfume_m"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "perfume_M-06",
+        "titulo": "Persona 3 Aigis",
+        "imagen": "./img/perfumes_m/persona3_primaniacs_aigis_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de mujer",
+            "id": "perfume_m"
+        },
+        "precio": 1000
+    },
+    {
+        "id": "perfume_H-01",
+        "titulo": "Persona 3 Hero",
+        "imagen": "./img/perfumes_H/persona3_primaniacs_hero_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de hombre",
+            "id": "perfume_h"
+        },
+        "precio": 1000
+    }
+    ,
+    {
+        "id": "perfume_H-02",
+        "titulo": "Persona 3 Junpei",
+        "imagen": "./img/perfumes_H/persona3_primaniacs_junpei_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de hombre",
+            "id": "perfume_h"
+        },
+        "precio": 1000
+    }
+    ,
+    {
+        "id": "perfume_H-03",
+        "titulo": "Persona 3 Akihiko",
+        "imagen": "./img/perfumes_H/persona3_primaniacs_akihiko_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de hombre",
+            "id": "perfume_h"
+        },
+        "precio": 1000
+    }
+    ,
+    {
+        "id": "perfume_H-04",
+        "titulo": "Persona 3 Koromaru",
+        "imagen": "./img/perfumes_H/persona3_primaniacs_koromaru_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de hombre",
+            "id": "perfume_h"
+        },
+        "precio": 1000
+    }
+    ,
+    {
+        "id": "perfume_H-05",
+        "titulo": "Persona 3 Amada",
+        "imagen": "./img/perfumes_H/persona3_primaniacs_amada_fragance.jpg",
+        "categoria": {
+            "nombre": "Perfumes de hombre",
+            "id": "perfume_h"
+        },
+        "precio": 1000
+    }
+    ,
+    {
+        "id": "perfume_H-06",
+        "titulo": "Persona 3 Shinjiro",
+        "imagen": "./img/perfumes_H/persona_3_fragance_shinjiro.jpg",
+        "categoria": {
+            "nombre": "Perfumes de hombre",
+            "id": "perfume_h"
+        },
+        "precio": 1000
+    }
+]
